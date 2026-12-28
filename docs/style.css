@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #141414;
+  color: #d8d8d8;
+  font-family: monospace;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 740px;
+  margin: 40px auto;
+  padding: 0 20px;
+  overflow-wrap: break-word; /* Parte palabras o URLs largas para que no se salgan */
+  word-break: break-word;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #d8d8d8;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+header img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain; /* Evita que el logo se deforme o se salga de su caja */
+  flex-shrink: 0;
+}
+
+a {
+  color: #d8d8d8;
+  text-decoration: underline;
+}
+
+a:hover {
+  background-color: #d8d8d8;
+  color: #141414;
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 1.15em;
+  margin-top: 28px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+pre {
+  border: 1px solid #d8d8d8;
+  padding: 12px;
+  overflow-x: auto; /* Si un comando es largo, pone barra de desplazamiento dentro del cuadro */
+}

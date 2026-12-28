@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads - Dream-Think</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background-color: #141414;
+      color: #d8d8d8;
+      font-family: monospace;
+      font-size: 15px;
+      line-height: 1.6;
+      max-width: 740px;
+      margin: 40px auto;
+      padding: 0 20px;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid #d8d8d8;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+    header img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    h2 {
+      font-size: 1.15em;
+      margin-top: 28px;
+    }
+    nav { margin-bottom: 25px; }
+    a { color: #d8d8d8; text-decoration: underline; }
+    a:hover { background-color: #d8d8d8; color: #141414; text-decoration: none; }
+    h2 { font-size: 1.15em; text-transform: uppercase; margin-top: 28px; }
+    pre {
+      border: 1px solid #d8d8d8;
+      padding: 12px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="DT logo">
+    <div>
+      <strong>~Dream-Think~</strong><br>
+      An experimental source based distribution with alternative FHS
+    </div>
+  </header>
+
+  <nav>
+    ---/ <a href="index.html">Home</a> \---
+    ---\ <a href="https://github.com/DTMTL/Dream-Think-Project/blob/main/Installation-guide.md">Installation guide</a> /---
+    ---/ <a href="https://github.com/DTMTL/Dream-Think-Project">GitHub</a> \---
+  </nav>
+
+  <main>
+    <h2>Tarballs (only amd64 support, not i686)</h2>
+    <p>
+      All rootfs are on GitHub. For extracting DT, using <code>tar</code> with
+      <code>--numeric-owner</code> preserves original permissions and ownership.
+    </p>
+
+    <ul>
+      <li>
+        <a href="https://github.com/DTMTL/Dream-Think-Project/releases/download/Nearb/Dream-Think-0.1.2-Nearb-basefull-x86_64.tar.xz">
+          Dream-Think-0.2-Tentor-x86_64.tar.xz
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com">
+          ---| view all 4 tarballs |---
+        </a>
+      </li>
+    </ul>
+
+    <h2>How to extract?</h2>
+    <pre>tar --numeric-owner -xvpf Dream-Think-*.tar.xz</pre>
+  </main>
+
+</body>
+</html>
