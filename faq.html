@@ -2,48 +2,47 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Dream-Think</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - Dream-Think</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <img src="logo.png" alt="Dream-Think logo">
+    <div>
+      <strong>Dream-Think Linux</strong><br>
+      Experimental source-based Linux distribution with a custom, non-FHS hierarchy
+    </div>
+  </header>
 
-	<header>
-	 <img src="logo.png" alt="DT logo">
-	 <div>
-	  <strong> Dream-Think Linux </strong><br>
-	  Experimental source based Linux distribution with alt FHS
-	  </div>
-	</header>
+  <nav>
+    <a href="index.html">---| Home |---</a>
+    <a href="downloads.html">---| Downloads |---</a>
+    <a href="faq.html">---| FAQ |---</a>
+    <a href="https://github.com/DTMTL/Dream-Think-Project/blob/main/Installation-guide.md">---| Install Guide |---</a>
+    <a href="https://github.com/DTMTL/Dream-Think-Project">---| GitHub |---</a>
+  </nav>
 
-	<nav>
-	---/ <a href="index.html">Home</a> \---
-	---\ <a href="downloads.html">Downloads</a> /---
-	---/ <a href="faq.html">FAQ</a> \---
-	---\ <a href="https://github.com/DTMTL/Dream-Think-Project">Github</a> /---
-	---/ <a href="https://github.com/DTMTL/Dream-Think-Project/blob/main/Installation-guide.md">Install Guide</a> \---
-	</nav>
+  <main>
+    <h2>Frequently Asked Questions</h2>
 
-<main>
-<h2>Frequently Asked Questions</h2>
+    <p><strong>What is Dream-Think?</strong><br>
+    An experimental source-based Linux distribution, made just for fun. Don't take it too seriously: it was originally for fun, and now it's for fun (lol). At first it was going to be a kernel from scratch, but that never happened, so it became a Linux distribution (based on LFS).</p>
 
-	<p><strong>What is Dream-Think?</strong><p>
-	An experimental source based distribution Linux, only make for fun, don't take this too serious, originaly for fun, now for fun (lol), originally became a kernel form scratch, but never happend, and now become a Linux distribution (based on LFS)
+    <p><strong>Is Dream-Think GNU/Linux?</strong><br>
+    No. Dream-Think uses alternative tools like ToyBox, musl, Clang and bmake (gmake is included, only for the package manager). It still has a few GNU tools, so it's not 100% GNU-less, and I don't want it to be. GNU is useful.</p>
 
-	<p><strong>Is Dream-Think GNU/Linux?</strong><p>
-	No. Dream-Think ses an alternative utilities like; ToyBox, Musl, Clang, bmake (gmake are incude, only for package manager), have a few GNU utilities, so it's not a 100%Gnules and i don't wanna become 100% gnuless. GNU its Useful
+    <p><strong>Why /Exosystem, /USERS and /Think-Boot?</strong><br>
+    One day in November or December, I think, I wondered: what happens if I create my own filesystem hierarchy? So it became real. Dream-Think was born as a personal experiment, but now you can try it.</p>
 
-	<p><strong>Why are /Exosystem, /USERS and /Think-Boot?</strong><p>
-	on some day on december or november, i think, why happend if created my own FHS? so it become real, Dream-Think browns like a personal experiment, but now, u can try it for now
+    <p><strong>What's the philosophy of this horrible project?</strong><br>
+    Do whatever you want, literally. Use GNU, use musl, use whatever. I like experiments, so my project has a peculiar philosophy: do anything you want, be respectful and don't insult anyone. It isn't a serious production OS. If you want a daily driver, use Debian, Arch or Ubuntu.</p>
 
-	<p><strong>What's the philosophy of this horrorful project?</strong><p>
-	do whatever u want, it's literally that, do ANYTHING DO U WANT, use GNU, use MUSL, use whatever, i like experiments, so lol, mi project is a peculiar philosophy; do anithing do u want, be respectful and don't insult all persons, and is'nt a serious production OS, if u want using daily driver distro, use Debian, Arch or Ubuntu, just don't use this if u want a daili driver OS
+    <p><strong>Where's the ISO or IMG?</strong><br>
+    No ISO or IMG for now, only a rootfs. I focus only on the rootfs, and only on x86-64 with EFI. You also need to compile the Linux kernel yourself.</p>
 
-	<p><strong>Where's the ISO or IMG?</strong><p>
-	no iso or img for now, only rootfs, i focus only on rootfs, and also, only on x86-64_efi, and also, u need to compile the Linux kernel
-
-	<p><strong>Why is development slow or paused right now?</strong><p>
-	i testing mi distro o bare metal, and i deslike VM or qemu, and it's more fun for my using bare metal, so lol
-</main>
-
+    <p><strong>Why is development slow or paused right now?</strong><br>
+    I'm testing my distro on bare metal. I dislike VMs and QEMU, and bare metal is more fun for me, so lol.</p>
+  </main>
 </body>
 </html>
